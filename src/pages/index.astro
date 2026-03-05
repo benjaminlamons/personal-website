@@ -3,30 +3,18 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import "../styles/global.css";
 
 const name = "Benjamin Lamons";
-const tagline = "Research · Books · Running · Food";
+const tagline = "Poker · Memos · Running";
 ---
 
 <BaseLayout title={name} description={tagline}>
-  <div class="prose-minimal">
+  <div>
     <h1>{name}</h1>
     <p class="mt-3 text-zinc-600">{tagline}</p>
 
-    <div class="mt-10 grid gap-6 sm:grid-cols-3">
-      <a href="/research" class="rounded-xl border border-zinc-200 p-5 hover:border-zinc-300">
-        <div class="text-sm font-medium">Research</div>
-        <div class="mt-2 text-sm text-zinc-600">Notes, links, and short writeups.</div>
-      </a>
-
-      <a href="/books" class="rounded-xl border border-zinc-200 p-5 hover:border-zinc-300">
-        <div class="text-sm font-medium">Books</div>
-        <div class="mt-2 text-sm text-zinc-600">What I read and what stuck.</div>
-      </a>
-
-      <a href="/restaurants" class="rounded-xl border border-zinc-200 p-5 hover:border-zinc-300">
-        <div class="text-sm font-medium">Food</div>
-        <div class="mt-2 text-sm text-zinc-600">Restaurants and quick notes.</div>
-      </a>
-    </div>
+    <ul class="mt-8 space-y-3">
+      <li><a href="/poker" class="underline">Poker</a></li>
+      <li><a href="/memos" class="underline">Memos</a></li>
+      <li><a href="/running" class="underline">Running</a></li>
+    </ul>
   </div>
 </BaseLayout>
-
